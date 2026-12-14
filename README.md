@@ -32,7 +32,7 @@ A five-page Tableau portfolio dashboard analysing a synthetic 2024 apparel retai
 > **Synthetic data only.** The dataset was generated to match the schema of Google's public `thelook_ecommerce` sample; it is not real retailer or customer data. Revenue and margin count **Complete orders only**. The customer identity table is intentionally omitted.
 
 > [!NOTE]
-> Images below are the **approved design preview**, not screenshots of the published Tableau workbook. Tableau Web Authoring controls some spacing, labels, markers, and chart rendering, so the live workbook may differ slightly.
+> Images below are **screenshots of the published Tableau workbook**.
 
 ## 📊 Verified headline numbers
 
@@ -59,27 +59,27 @@ A five-page Tableau portfolio dashboard analysing a synthetic 2024 apparel retai
 ### 1️⃣ 📈 Executive KPI
 Weekly revenue with a four-week rolling view, regional share, category treemap, and one regional detail table.
 
-![Executive KPI — approved design preview](screenshots/01-executive-kpi-approved-preview.jpg)
+![Executive KPI — actual Tableau dashboard](screenshots/01-executive-kpi-actual-tableau.png)
 
 ### 2️⃣ 👟 Sales & Categories
 The dashboard's **only bar chart** — all ten category bars in one blue — plus margin bubbles, cumulative SKU revenue, and SKU detail. The top 10 SKUs contribute 15.6%; it takes 126 SKUs to reach 80%.
 
-![Sales and Categories — approved design preview](screenshots/02-sales-categories-approved-preview.jpg)
+![Sales and Categories — actual Tableau dashboard](screenshots/02-sales-categories-actual-tableau.png)
 
 ### 3️⃣ 🗺️ Store Performance
 A colourful geographic store map by region, revenue-versus-margin scatter, orders-versus-AOV bubbles, and store detail. Store revenue ranges from Denver at $79,186 to Atlanta at $113,723 in the design data.
 
-![Store Performance — approved design preview](screenshots/03-store-performance-approved-preview.jpg)
+![Store Performance — actual Tableau dashboard](screenshots/03-store-performance-actual-tableau.png)
 
 ### 4️⃣ 📦 Inventory
 Category sell-through distributions, all 52 weeks of stockout events, inventory risk, and the slowest SKUs. Swim ends at 54.5% sell-through; stockouts peak at 626 events in the week of 23 Dec.
 
-![Inventory — approved design preview](screenshots/04-inventory-approved-preview.jpg)
+![Inventory — actual Tableau dashboard](screenshots/04-inventory-actual-tableau.png)
 
 ### 5️⃣ 🏷️ Promotions & Margin
 Baseline-versus-promotion unit performance, discount depth, margin impact, and all ten promotions in one table. Volume rose, but none of the ten promotions was margin-positive.
 
-![Promotions and Margin — approved design preview](screenshots/05-promotions-margin-approved-preview.jpg)
+![Promotions and Margin — actual Tableau dashboard](screenshots/05-promotions-margin-actual-tableau.png)
 
 ## 🎨 Design choices
 
@@ -113,7 +113,7 @@ docs/          Data source and data dictionary
 scripts/       Python metric computation
 sql/           BigQuery setup and analysis queries
 tableau/       Background theme and final build specification
-screenshots/   Approved design preview pages
+screenshots/   Actual Tableau dashboard screenshots
 README.md
 ```
 
