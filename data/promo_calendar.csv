@@ -1,0 +1,11 @@
+promo_id,promo_name,start_date,end_date,discount_pct,categories,promo_type,channel
+P001,Winter Clearance,2024-01-15,2024-01-28,0.25,Outerwear,Category,All channels
+P002,Accessories Flash Sale,2024-02-12,2024-02-18,0.1,Accessories,Category,All channels
+P003,Spring Active Event,2024-03-18,2024-03-31,0.2,Activewear,Category,All channels
+P004,Memorial Day Sale,2024-05-24,2024-05-27,0.2,All,Sitewide,All channels
+P005,Summer Swim Event,2024-06-10,2024-06-23,0.25,Swim,Category,All channels
+P006,Summer Clearance,2024-08-05,2024-08-18,0.3,Swim;Dresses,Category,All channels
+P007,Back to School,2024-08-19,2024-09-01,0.15,Footwear;Denim,Category,All channels
+P008,Fall Denim Days,2024-10-07,2024-10-20,0.2,Denim,Category,All channels
+P009,Black Friday Week,2024-11-25,2024-12-01,0.3,All,Sitewide,All channels
+P010,Holiday Sale,2024-12-09,2024-12-22,0.2,All,Sitewide,All channels

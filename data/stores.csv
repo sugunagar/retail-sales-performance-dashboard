@@ -1,0 +1,21 @@
+id,name,region,distribution_center_id,city,state
+1,Boston - Newbury St,Northeast,1,Boston,MA
+2,New York - SoHo,Northeast,1,New York,NY
+3,Philadelphia - Rittenhouse,Northeast,1,Philadelphia,PA
+4,Pittsburgh - Shadyside,Northeast,1,Pittsburgh,PA
+5,Atlanta - Buckhead,Southeast,2,Atlanta,GA
+6,Charlotte - South End,Southeast,2,Charlotte,NC
+7,Miami - Wynwood,Southeast,2,Miami,FL
+8,Nashville - The Gulch,Southeast,2,Nashville,TN
+9,Chicago - Wicker Park,Midwest,3,Chicago,IL
+10,Columbus - Short North,Midwest,3,Columbus,OH
+11,Minneapolis - North Loop,Midwest,3,Minneapolis,MN
+12,Detroit - Midtown,Midwest,3,Detroit,MI
+13,Dallas - Deep Ellum,Southwest,4,Dallas,TX
+14,Houston - Montrose,Southwest,4,Houston,TX
+15,Phoenix - Roosevelt Row,Southwest,4,Phoenix,AZ
+16,Denver - RiNo,Southwest,4,Denver,CO
+17,Los Angeles - Silver Lake,West,5,Los Angeles,CA
+18,San Francisco - Hayes Valley,West,5,San Francisco,CA
+19,Seattle - Capitol Hill,West,5,Seattle,WA
+20,Portland - Pearl District,West,5,Portland,OR

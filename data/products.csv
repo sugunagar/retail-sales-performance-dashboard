@@ -1,0 +1,241 @@
+id,cost,category,name,brand,retail_price,department,sku,distribution_center_id
+1,14.85,Accessories,UrbanThread Heritage Accessory,UrbanThread,37.69,Accessories,SKU-10001,3
+2,4.89,Accessories,NorthPeak Modern Accessory,NorthPeak,13.45,Accessories,SKU-10002,4
+3,14.5,Accessories,Atlas Apparel Signature Accessory,Atlas Apparel,36.58,Accessories,SKU-10003,2
+4,8.61,Accessories,Summit Supply Modern Accessory,Summit Supply,24.23,Accessories,SKU-10004,1
+5,6.74,Accessories,Marble & Main Heritage Accessory,Marble & Main,16.29,Accessories,SKU-10005,2
+6,11.94,Accessories,Bluebird Essential Accessory,Bluebird,34.1,Accessories,SKU-10006,5
+7,12.58,Accessories,UrbanThread Modern Accessory,UrbanThread,35.11,Accessories,SKU-10007,5
+8,14.47,Accessories,NorthPeak Vintage Accessory,NorthPeak,38.56,Accessories,SKU-10008,2
+9,12.81,Accessories,Atlas Apparel Vintage Accessory,Atlas Apparel,34.52,Accessories,SKU-10009,1
+10,4.51,Accessories,Summit Supply Modern Accessory,Summit Supply,12.24,Accessories,SKU-10010,4
+11,13.85,Accessories,Marble & Main Everyday Accessory,Marble & Main,35.27,Accessories,SKU-10011,3
+12,12.03,Accessories,Bluebird Premium Accessory,Bluebird,30.77,Accessories,SKU-10012,1
+13,11.62,Accessories,UrbanThread Vintage Accessory,UrbanThread,34.06,Accessories,SKU-10013,3
+14,13.91,Accessories,NorthPeak Everyday Accessory,NorthPeak,37.24,Accessories,SKU-10014,3
+15,10.6,Accessories,Atlas Apparel Relaxed Accessory,Atlas Apparel,30.45,Accessories,SKU-10015,1
+16,9.13,Accessories,Summit Supply Premium Accessory,Summit Supply,26.41,Accessories,SKU-10016,3
+17,17.08,Accessories,Marble & Main Vintage Accessory,Marble & Main,40.16,Accessories,SKU-10017,1
+18,7.97,Accessories,Bluebird Signature Accessory,Bluebird,21.29,Accessories,SKU-10018,4
+19,11.35,Accessories,UrbanThread Performance Accessory,UrbanThread,30.38,Accessories,SKU-10019,4
+20,9.19,Accessories,NorthPeak Heritage Accessory,NorthPeak,25.41,Accessories,SKU-10020,1
+21,5.04,Accessories,Atlas Apparel Modern Accessory,Atlas Apparel,12.75,Accessories,SKU-10021,4
+22,10.86,Accessories,Summit Supply Performance Accessory,Summit Supply,27.24,Accessories,SKU-10022,3
+23,6.17,Accessories,Marble & Main Signature Accessory,Marble & Main,17.03,Accessories,SKU-10023,3
+24,9.75,Accessories,Bluebird Relaxed Accessory,Bluebird,24.57,Accessories,SKU-10024,4
+25,28.17,Activewear,UrbanThread Relaxed Activewear Piece,UrbanThread,61.29,Women,SKU-10025,1
+26,22.81,Activewear,NorthPeak Essential Activewear Piece,NorthPeak,51.7,Women,SKU-10026,3
+27,20.39,Activewear,Atlas Apparel Relaxed Activewear Piece,Atlas Apparel,46.8,Women,SKU-10027,1
+28,29.25,Activewear,Summit Supply Premium Activewear Piece,Summit Supply,61.5,Women,SKU-10028,5
+29,30.87,Activewear,Marble & Main Relaxed Activewear Piece,Marble & Main,61.12,Women,SKU-10029,3
+30,14.91,Activewear,Bluebird Signature Activewear Piece,Bluebird,29.3,Women,SKU-10030,3
+31,30.24,Activewear,UrbanThread Premium Activewear Piece,UrbanThread,72.62,Women,SKU-10031,3
+32,24.26,Activewear,NorthPeak Essential Activewear Piece,NorthPeak,55.97,Women,SKU-10032,3
+33,24.16,Activewear,Atlas Apparel Performance Activewear Piece,Atlas Apparel,54.99,Women,SKU-10033,2
+34,27.37,Activewear,Summit Supply Premium Activewear Piece,Summit Supply,57.68,Women,SKU-10034,1
+35,33.32,Activewear,Marble & Main Everyday Activewear Piece,Marble & Main,75.1,Women,SKU-10035,1
+36,30.8,Activewear,Bluebird Relaxed Activewear Piece,Bluebird,59.58,Women,SKU-10036,4
+37,19.32,Activewear,UrbanThread Modern Activewear Piece,UrbanThread,44.03,Women,SKU-10037,4
+38,29.49,Activewear,NorthPeak Relaxed Activewear Piece,NorthPeak,71.81,Women,SKU-10038,5
+39,20.09,Activewear,Atlas Apparel Essential Activewear Piece,Atlas Apparel,41.12,Women,SKU-10039,3
+40,23.73,Activewear,Summit Supply Signature Activewear Piece,Summit Supply,49.14,Women,SKU-10040,5
+41,19.02,Activewear,Marble & Main Relaxed Activewear Piece,Marble & Main,46.08,Women,SKU-10041,2
+42,25.91,Activewear,Bluebird Performance Activewear Piece,Bluebird,57.36,Women,SKU-10042,5
+43,17.5,Activewear,UrbanThread Premium Activewear Piece,UrbanThread,37.38,Women,SKU-10043,3
+44,37.47,Activewear,NorthPeak Classic Activewear Piece,NorthPeak,84.57,Women,SKU-10044,4
+45,35.82,Activewear,Atlas Apparel Essential Activewear Piece,Atlas Apparel,78.78,Women,SKU-10045,3
+46,20.3,Activewear,Summit Supply Heritage Activewear Piece,Summit Supply,46.01,Women,SKU-10046,4
+47,21.34,Activewear,Marble & Main Modern Activewear Piece,Marble & Main,49.3,Women,SKU-10047,4
+48,21.44,Activewear,Bluebird Performance Activewear Piece,Bluebird,42.96,Women,SKU-10048,2
+49,24.42,Denim,UrbanThread Classic Denim Piece,UrbanThread,53.04,Men,SKU-10049,2
+50,28.4,Denim,NorthPeak Everyday Denim Piece,NorthPeak,64.56,Men,SKU-10050,4
+51,52.08,Denim,Atlas Apparel Performance Denim Piece,Atlas Apparel,107.12,Men,SKU-10051,5
+52,21.93,Denim,Summit Supply Essential Denim Piece,Summit Supply,46.62,Men,SKU-10052,4
+53,24.71,Denim,Marble & Main Modern Denim Piece,Marble & Main,51.88,Men,SKU-10053,3
+54,43.66,Denim,Bluebird Essential Denim Piece,Bluebird,107.81,Men,SKU-10054,5
+55,52.39,Denim,UrbanThread Relaxed Denim Piece,UrbanThread,97.28,Men,SKU-10055,4
+56,19.93,Denim,NorthPeak Premium Denim Piece,NorthPeak,46.16,Men,SKU-10056,5
+57,54.77,Denim,Atlas Apparel Heritage Denim Piece,Atlas Apparel,96.79,Men,SKU-10057,3
+58,42.29,Denim,Summit Supply Essential Denim Piece,Summit Supply,84.39,Men,SKU-10058,2
+59,35.16,Denim,Marble & Main Performance Denim Piece,Marble & Main,72.68,Men,SKU-10059,5
+60,29.41,Denim,Bluebird Premium Denim Piece,Bluebird,74.5,Men,SKU-10060,2
+61,38.01,Denim,UrbanThread Performance Denim Piece,UrbanThread,93.49,Men,SKU-10061,1
+62,24.41,Denim,NorthPeak Heritage Denim Piece,NorthPeak,49.33,Men,SKU-10062,1
+63,51.22,Denim,Atlas Apparel Performance Denim Piece,Atlas Apparel,98.6,Men,SKU-10063,1
+64,48.51,Denim,Summit Supply Essential Denim Piece,Summit Supply,104.86,Men,SKU-10064,2
+65,29.41,Denim,Marble & Main Everyday Denim Piece,Marble & Main,54.98,Men,SKU-10065,1
+66,22.88,Denim,Bluebird Vintage Denim Piece,Bluebird,48.6,Men,SKU-10066,1
+67,36.66,Denim,UrbanThread Vintage Denim Piece,UrbanThread,83.42,Men,SKU-10067,2
+68,31.38,Denim,NorthPeak Modern Denim Piece,NorthPeak,65.67,Men,SKU-10068,5
+69,46.88,Denim,Atlas Apparel Signature Denim Piece,Atlas Apparel,100.32,Men,SKU-10069,1
+70,23.93,Denim,Summit Supply Relaxed Denim Piece,Summit Supply,60.39,Men,SKU-10070,3
+71,36.79,Denim,Marble & Main Classic Denim Piece,Marble & Main,72.06,Men,SKU-10071,2
+72,41.46,Denim,Bluebird Classic Denim Piece,Bluebird,79.04,Men,SKU-10072,5
+73,30.61,Dresses,UrbanThread Essential Dress,UrbanThread,66.2,Women,SKU-10073,4
+74,26.01,Dresses,NorthPeak Relaxed Dress,NorthPeak,63.75,Women,SKU-10074,5
+75,32.4,Dresses,Atlas Apparel Signature Dress,Atlas Apparel,78.47,Women,SKU-10075,3
+76,47.73,Dresses,Summit Supply Premium Dress,Summit Supply,107.88,Women,SKU-10076,5
+77,37.79,Dresses,Marble & Main Classic Dress,Marble & Main,82.62,Women,SKU-10077,2
+78,50.1,Dresses,Bluebird Everyday Dress,Bluebird,98.79,Women,SKU-10078,4
+79,49.77,Dresses,UrbanThread Performance Dress,UrbanThread,108.86,Women,SKU-10079,4
+80,18.43,Dresses,NorthPeak Everyday Dress,NorthPeak,47.61,Women,SKU-10080,1
+81,53.15,Dresses,Atlas Apparel Performance Dress,Atlas Apparel,114.88,Women,SKU-10081,5
+82,41.58,Dresses,Summit Supply Signature Dress,Summit Supply,104.07,Women,SKU-10082,4
+83,51.86,Dresses,Marble & Main Classic Dress,Marble & Main,103.61,Women,SKU-10083,2
+84,42.46,Dresses,Bluebird Everyday Dress,Bluebird,87.21,Women,SKU-10084,4
+85,22.22,Dresses,UrbanThread Classic Dress,UrbanThread,53.7,Women,SKU-10085,3
+86,34.61,Dresses,NorthPeak Modern Dress,NorthPeak,77.28,Women,SKU-10086,4
+87,41.09,Dresses,Atlas Apparel Premium Dress,Atlas Apparel,103.94,Women,SKU-10087,3
+88,49.96,Dresses,Summit Supply Modern Dress,Summit Supply,114.5,Women,SKU-10088,1
+89,20.94,Dresses,Marble & Main Modern Dress,Marble & Main,47.02,Women,SKU-10089,3
+90,43.58,Dresses,Bluebird Modern Dress,Bluebird,101.95,Women,SKU-10090,2
+91,50.41,Dresses,UrbanThread Relaxed Dress,UrbanThread,111.87,Women,SKU-10091,2
+92,32.21,Dresses,NorthPeak Heritage Dress,NorthPeak,69.14,Women,SKU-10092,1
+93,21.76,Dresses,Atlas Apparel Everyday Dress,Atlas Apparel,51.82,Women,SKU-10093,3
+94,28.32,Dresses,Summit Supply Essential Dress,Summit Supply,70.67,Women,SKU-10094,3
+95,51.92,Dresses,Marble & Main Relaxed Dress,Marble & Main,114.89,Women,SKU-10095,3
+96,28.52,Dresses,Bluebird Classic Dress,Bluebird,70.11,Women,SKU-10096,4
+97,73.34,Footwear,UrbanThread Premium Footwear Pair,UrbanThread,131.25,Unisex,SKU-10097,2
+98,38.42,Footwear,NorthPeak Vintage Footwear Pair,NorthPeak,67.16,Unisex,SKU-10098,1
+99,74.03,Footwear,Atlas Apparel Performance Footwear Pair,Atlas Apparel,132.4,Unisex,SKU-10099,1
+100,30.33,Footwear,Summit Supply Vintage Footwear Pair,Summit Supply,55.46,Unisex,SKU-10100,4
+101,78.72,Footwear,Marble & Main Premium Footwear Pair,Marble & Main,123.13,Unisex,SKU-10101,5
+102,32.92,Footwear,Bluebird Performance Footwear Pair,Bluebird,59.86,Unisex,SKU-10102,5
+103,64.71,Footwear,UrbanThread Vintage Footwear Pair,UrbanThread,120.63,Unisex,SKU-10103,5
+104,35.68,Footwear,NorthPeak Essential Footwear Pair,NorthPeak,58.41,Unisex,SKU-10104,1
+105,51.48,Footwear,Atlas Apparel Everyday Footwear Pair,Atlas Apparel,97.89,Unisex,SKU-10105,4
+106,76.89,Footwear,Summit Supply Vintage Footwear Pair,Summit Supply,127.35,Unisex,SKU-10106,4
+107,42.44,Footwear,Marble & Main Classic Footwear Pair,Marble & Main,71.41,Unisex,SKU-10107,4
+108,87.87,Footwear,Bluebird Everyday Footwear Pair,Bluebird,138.32,Unisex,SKU-10108,1
+109,60.25,Footwear,UrbanThread Premium Footwear Pair,UrbanThread,107.39,Unisex,SKU-10109,5
+110,62.6,Footwear,NorthPeak Heritage Footwear Pair,NorthPeak,115.31,Unisex,SKU-10110,1
+111,43.97,Footwear,Atlas Apparel Everyday Footwear Pair,Atlas Apparel,70.6,Unisex,SKU-10111,3
+112,71.48,Footwear,Summit Supply Vintage Footwear Pair,Summit Supply,121.65,Unisex,SKU-10112,3
+113,35.5,Footwear,Marble & Main Everyday Footwear Pair,Marble & Main,67.34,Unisex,SKU-10113,2
+114,55.95,Footwear,Bluebird Premium Footwear Pair,Bluebird,104.13,Unisex,SKU-10114,4
+115,76.2,Footwear,UrbanThread Signature Footwear Pair,UrbanThread,134.95,Unisex,SKU-10115,3
+116,44.85,Footwear,NorthPeak Essential Footwear Pair,NorthPeak,89.34,Unisex,SKU-10116,1
+117,38.09,Footwear,Atlas Apparel Classic Footwear Pair,Atlas Apparel,66.4,Unisex,SKU-10117,2
+118,51.78,Footwear,Summit Supply Signature Footwear Pair,Summit Supply,91.37,Unisex,SKU-10118,4
+119,55.2,Footwear,Marble & Main Vintage Footwear Pair,Marble & Main,90.0,Unisex,SKU-10119,2
+120,65.6,Footwear,Bluebird Performance Footwear Pair,Bluebird,105.01,Unisex,SKU-10120,1
+121,39.46,Hoodies & Sweatshirts,UrbanThread Classic Hoodie,UrbanThread,81.31,Unisex,SKU-10121,2
+122,27.35,Hoodies & Sweatshirts,NorthPeak Modern Hoodie,NorthPeak,53.38,Unisex,SKU-10122,2
+123,38.94,Hoodies & Sweatshirts,Atlas Apparel Signature Hoodie,Atlas Apparel,75.85,Unisex,SKU-10123,5
+124,36.58,Hoodies & Sweatshirts,Summit Supply Modern Hoodie,Summit Supply,82.11,Unisex,SKU-10124,1
+125,38.11,Hoodies & Sweatshirts,Marble & Main Everyday Hoodie,Marble & Main,68.05,Unisex,SKU-10125,2
+126,35.36,Hoodies & Sweatshirts,Bluebird Signature Hoodie,Bluebird,87.71,Unisex,SKU-10126,4
+127,25.08,Hoodies & Sweatshirts,UrbanThread Essential Hoodie,UrbanThread,52.1,Unisex,SKU-10127,4
+128,27.94,Hoodies & Sweatshirts,NorthPeak Heritage Hoodie,NorthPeak,56.33,Unisex,SKU-10128,1
+129,22.61,Hoodies & Sweatshirts,Atlas Apparel Signature Hoodie,Atlas Apparel,46.5,Unisex,SKU-10129,1
+130,20.48,Hoodies & Sweatshirts,Summit Supply Performance Hoodie,Summit Supply,44.12,Unisex,SKU-10130,5
+131,35.12,Hoodies & Sweatshirts,Marble & Main Vintage Hoodie,Marble & Main,65.58,Unisex,SKU-10131,5
+132,18.99,Hoodies & Sweatshirts,Bluebird Vintage Hoodie,Bluebird,42.79,Unisex,SKU-10132,2
+133,19.49,Hoodies & Sweatshirts,UrbanThread Classic Hoodie,UrbanThread,39.4,Unisex,SKU-10133,3
+134,31.28,Hoodies & Sweatshirts,NorthPeak Heritage Hoodie,NorthPeak,60.81,Unisex,SKU-10134,1
+135,40.91,Hoodies & Sweatshirts,Atlas Apparel Relaxed Hoodie,Atlas Apparel,84.89,Unisex,SKU-10135,2
+136,26.63,Hoodies & Sweatshirts,Summit Supply Performance Hoodie,Summit Supply,51.06,Unisex,SKU-10136,3
+137,33.02,Hoodies & Sweatshirts,Marble & Main Premium Hoodie,Marble & Main,62.13,Unisex,SKU-10137,2
+138,39.89,Hoodies & Sweatshirts,Bluebird Everyday Hoodie,Bluebird,81.4,Unisex,SKU-10138,4
+139,36.39,Hoodies & Sweatshirts,UrbanThread Relaxed Hoodie,UrbanThread,71.86,Unisex,SKU-10139,1
+140,26.02,Hoodies & Sweatshirts,NorthPeak Vintage Hoodie,NorthPeak,55.16,Unisex,SKU-10140,2
+141,38.91,Hoodies & Sweatshirts,Atlas Apparel Everyday Hoodie,Atlas Apparel,81.45,Unisex,SKU-10141,4
+142,41.22,Hoodies & Sweatshirts,Summit Supply Signature Hoodie,Summit Supply,81.86,Unisex,SKU-10142,5
+143,36.42,Hoodies & Sweatshirts,Marble & Main Heritage Hoodie,Marble & Main,67.29,Unisex,SKU-10143,2
+144,32.5,Hoodies & Sweatshirts,Bluebird Everyday Hoodie,Bluebird,62.43,Unisex,SKU-10144,1
+145,42.24,Outerwear,UrbanThread Vintage Outerwear Piece,UrbanThread,95.97,Unisex,SKU-10145,3
+146,80.38,Outerwear,NorthPeak Signature Outerwear Piece,NorthPeak,157.43,Unisex,SKU-10146,5
+147,111.11,Outerwear,Atlas Apparel Vintage Outerwear Piece,Atlas Apparel,217.84,Unisex,SKU-10147,4
+148,99.34,Outerwear,Summit Supply Classic Outerwear Piece,Summit Supply,185.0,Unisex,SKU-10148,1
+149,46.03,Outerwear,Marble & Main Performance Outerwear Piece,Marble & Main,85.73,Unisex,SKU-10149,3
+150,111.24,Outerwear,Bluebird Heritage Outerwear Piece,Bluebird,217.98,Unisex,SKU-10150,5
+151,74.74,Outerwear,UrbanThread Relaxed Outerwear Piece,UrbanThread,137.62,Unisex,SKU-10151,1
+152,86.05,Outerwear,NorthPeak Premium Outerwear Piece,NorthPeak,157.76,Unisex,SKU-10152,5
+153,97.99,Outerwear,Atlas Apparel Classic Outerwear Piece,Atlas Apparel,195.16,Unisex,SKU-10153,2
+154,48.74,Outerwear,Summit Supply Performance Outerwear Piece,Summit Supply,86.82,Unisex,SKU-10154,4
+155,90.32,Outerwear,Marble & Main Classic Outerwear Piece,Marble & Main,179.86,Unisex,SKU-10155,5
+156,90.19,Outerwear,Bluebird Heritage Outerwear Piece,Bluebird,183.52,Unisex,SKU-10156,1
+157,52.12,Outerwear,UrbanThread Premium Outerwear Piece,UrbanThread,112.83,Unisex,SKU-10157,5
+158,41.06,Outerwear,NorthPeak Premium Outerwear Piece,NorthPeak,80.63,Unisex,SKU-10158,4
+159,45.55,Outerwear,Atlas Apparel Relaxed Outerwear Piece,Atlas Apparel,84.15,Unisex,SKU-10159,5
+160,97.74,Outerwear,Summit Supply Signature Outerwear Piece,Summit Supply,174.03,Unisex,SKU-10160,5
+161,53.81,Outerwear,Marble & Main Performance Outerwear Piece,Marble & Main,128.72,Unisex,SKU-10161,2
+162,86.59,Outerwear,Bluebird Essential Outerwear Piece,Bluebird,162.64,Unisex,SKU-10162,2
+163,115.23,Outerwear,UrbanThread Relaxed Outerwear Piece,UrbanThread,204.12,Unisex,SKU-10163,1
+164,74.14,Outerwear,NorthPeak Signature Outerwear Piece,NorthPeak,127.87,Unisex,SKU-10164,5
+165,112.79,Outerwear,Atlas Apparel Modern Outerwear Piece,Atlas Apparel,219.82,Unisex,SKU-10165,3
+166,49.12,Outerwear,Summit Supply Essential Outerwear Piece,Summit Supply,99.15,Unisex,SKU-10166,5
+167,104.95,Outerwear,Marble & Main Classic Outerwear Piece,Marble & Main,178.12,Unisex,SKU-10167,2
+168,92.85,Outerwear,Bluebird Heritage Outerwear Piece,Bluebird,208.14,Unisex,SKU-10168,1
+169,42.38,Pants,UrbanThread Classic Pants,UrbanThread,87.46,Men,SKU-10169,3
+170,41.81,Pants,NorthPeak Relaxed Pants,NorthPeak,82.52,Men,SKU-10170,3
+171,28.61,Pants,Atlas Apparel Everyday Pants,Atlas Apparel,63.58,Men,SKU-10171,4
+172,43.62,Pants,Summit Supply Premium Pants,Summit Supply,83.88,Men,SKU-10172,4
+173,21.6,Pants,Marble & Main Heritage Pants,Marble & Main,46.11,Men,SKU-10173,1
+174,38.35,Pants,Bluebird Modern Pants,Bluebird,74.18,Men,SKU-10174,3
+175,28.17,Pants,UrbanThread Performance Pants,UrbanThread,60.98,Men,SKU-10175,5
+176,21.88,Pants,NorthPeak Classic Pants,NorthPeak,41.18,Men,SKU-10176,2
+177,20.89,Pants,Atlas Apparel Premium Pants,Atlas Apparel,38.93,Men,SKU-10177,3
+178,27.4,Pants,Summit Supply Vintage Pants,Summit Supply,53.75,Men,SKU-10178,1
+179,26.6,Pants,Marble & Main Vintage Pants,Marble & Main,58.07,Men,SKU-10179,4
+180,22.65,Pants,Bluebird Signature Pants,Bluebird,47.42,Men,SKU-10180,2
+181,30.03,Pants,UrbanThread Premium Pants,UrbanThread,60.0,Men,SKU-10181,1
+182,43.43,Pants,NorthPeak Essential Pants,NorthPeak,86.77,Men,SKU-10182,3
+183,36.21,Pants,Atlas Apparel Signature Pants,Atlas Apparel,64.37,Men,SKU-10183,3
+184,44.26,Pants,Summit Supply Everyday Pants,Summit Supply,81.83,Men,SKU-10184,2
+185,32.13,Pants,Marble & Main Performance Pants,Marble & Main,54.35,Men,SKU-10185,3
+186,33.56,Pants,Bluebird Modern Pants,Bluebird,76.0,Men,SKU-10186,2
+187,49.55,Pants,UrbanThread Signature Pants,UrbanThread,90.82,Men,SKU-10187,3
+188,38.66,Pants,NorthPeak Relaxed Pants,NorthPeak,77.69,Men,SKU-10188,1
+189,21.16,Pants,Atlas Apparel Classic Pants,Atlas Apparel,43.29,Men,SKU-10189,1
+190,21.66,Pants,Summit Supply Essential Pants,Summit Supply,46.3,Men,SKU-10190,1
+191,33.21,Pants,Marble & Main Classic Pants,Marble & Main,72.21,Men,SKU-10191,3
+192,40.44,Pants,Bluebird Signature Pants,Bluebird,70.41,Men,SKU-10192,1
+193,24.21,Shirts,UrbanThread Vintage Shirt,UrbanThread,60.4,Men,SKU-10193,2
+194,28.91,Shirts,NorthPeak Premium Shirt,NorthPeak,69.5,Men,SKU-10194,1
+195,16.54,Shirts,Atlas Apparel Classic Shirt,Atlas Apparel,32.19,Men,SKU-10195,1
+196,26.29,Shirts,Summit Supply Premium Shirt,Summit Supply,50.36,Men,SKU-10196,1
+197,10.28,Shirts,Marble & Main Everyday Shirt,Marble & Main,25.83,Men,SKU-10197,3
+198,14.42,Shirts,Bluebird Classic Shirt,Bluebird,31.35,Men,SKU-10198,5
+199,26.59,Shirts,UrbanThread Essential Shirt,UrbanThread,51.81,Men,SKU-10199,2
+200,14.32,Shirts,NorthPeak Essential Shirt,NorthPeak,27.53,Men,SKU-10200,2
+201,31.5,Shirts,Atlas Apparel Essential Shirt,Atlas Apparel,58.18,Men,SKU-10201,1
+202,23.43,Shirts,Summit Supply Vintage Shirt,Summit Supply,54.79,Men,SKU-10202,5
+203,18.98,Shirts,Marble & Main Essential Shirt,Marble & Main,37.68,Men,SKU-10203,3
+204,20.38,Shirts,Bluebird Everyday Shirt,Bluebird,44.81,Men,SKU-10204,4
+205,25.36,Shirts,UrbanThread Modern Shirt,UrbanThread,53.35,Men,SKU-10205,5
+206,21.2,Shirts,NorthPeak Performance Shirt,NorthPeak,45.96,Men,SKU-10206,1
+207,29.8,Shirts,Atlas Apparel Signature Shirt,Atlas Apparel,64.8,Men,SKU-10207,3
+208,13.59,Shirts,Summit Supply Relaxed Shirt,Summit Supply,29.7,Men,SKU-10208,2
+209,27.14,Shirts,Marble & Main Heritage Shirt,Marble & Main,59.13,Men,SKU-10209,5
+210,13.99,Shirts,Bluebird Performance Shirt,Bluebird,33.92,Men,SKU-10210,5
+211,36.48,Shirts,UrbanThread Heritage Shirt,UrbanThread,70.63,Men,SKU-10211,3
+212,28.91,Shirts,NorthPeak Relaxed Shirt,NorthPeak,61.67,Men,SKU-10212,2
+213,21.43,Shirts,Atlas Apparel Relaxed Shirt,Atlas Apparel,50.85,Men,SKU-10213,4
+214,26.14,Shirts,Summit Supply Signature Shirt,Summit Supply,64.15,Men,SKU-10214,1
+215,35.11,Shirts,Marble & Main Vintage Shirt,Marble & Main,70.2,Men,SKU-10215,4
+216,12.38,Shirts,Bluebird Signature Shirt,Bluebird,29.99,Men,SKU-10216,4
+217,33.16,Swim,UrbanThread Signature Swim Piece,UrbanThread,74.05,Women,SKU-10217,2
+218,17.14,Swim,NorthPeak Classic Swim Piece,NorthPeak,39.29,Women,SKU-10218,3
+219,17.57,Swim,Atlas Apparel Classic Swim Piece,Atlas Apparel,42.97,Women,SKU-10219,3
+220,32.55,Swim,Summit Supply Relaxed Swim Piece,Summit Supply,77.97,Women,SKU-10220,3
+221,14.94,Swim,Marble & Main Essential Swim Piece,Marble & Main,35.53,Women,SKU-10221,2
+222,28.74,Swim,Bluebird Modern Swim Piece,Bluebird,68.24,Women,SKU-10222,5
+223,36.8,Swim,UrbanThread Heritage Swim Piece,UrbanThread,79.23,Women,SKU-10223,5
+224,13.72,Swim,NorthPeak Performance Swim Piece,NorthPeak,33.59,Women,SKU-10224,2
+225,29.98,Swim,Atlas Apparel Vintage Swim Piece,Atlas Apparel,57.64,Women,SKU-10225,5
+226,26.91,Swim,Summit Supply Everyday Swim Piece,Summit Supply,60.84,Women,SKU-10226,1
+227,18.45,Swim,Marble & Main Essential Swim Piece,Marble & Main,42.66,Women,SKU-10227,5
+228,26.91,Swim,Bluebird Modern Swim Piece,Bluebird,59.21,Women,SKU-10228,2
+229,19.64,Swim,UrbanThread Essential Swim Piece,UrbanThread,48.56,Women,SKU-10229,4
+230,24.46,Swim,NorthPeak Relaxed Swim Piece,NorthPeak,68.62,Women,SKU-10230,5
+231,15.46,Swim,Atlas Apparel Modern Swim Piece,Atlas Apparel,36.03,Women,SKU-10231,1
+232,20.02,Swim,Summit Supply Relaxed Swim Piece,Summit Supply,43.23,Women,SKU-10232,1
+233,20.16,Swim,Marble & Main Essential Swim Piece,Marble & Main,50.68,Women,SKU-10233,2
+234,24.48,Swim,Bluebird Everyday Swim Piece,Bluebird,65.51,Women,SKU-10234,5
+235,18.73,Swim,UrbanThread Modern Swim Piece,UrbanThread,46.97,Women,SKU-10235,2
+236,18.28,Swim,NorthPeak Classic Swim Piece,NorthPeak,42.24,Women,SKU-10236,5
+237,32.95,Swim,Atlas Apparel Heritage Swim Piece,Atlas Apparel,74.4,Women,SKU-10237,3
+238,23.27,Swim,Summit Supply Heritage Swim Piece,Summit Supply,54.53,Women,SKU-10238,3
+239,21.57,Swim,Marble & Main Heritage Swim Piece,Marble & Main,51.73,Women,SKU-10239,1
+240,28.98,Swim,Bluebird Vintage Swim Piece,Bluebird,77.61,Women,SKU-10240,5
