@@ -48,7 +48,7 @@ A five-page Tableau portfolio dashboard analysing a synthetic 2024 apparel retai
 | Best category margin | Accessories · 61.0% |
 | Store revenue median | $94,807 |
 | Sell-through | 82.8% · 5,749 units remaining |
-| Stockout events | 3,147 |
+| First-choice stockout events | 2,162 · peak 367 in week of 16 Dec |
 | Slow SKUs under 70% sell-through | 39 |
 | Discounts given | $80,233 |
 | Promotion unit lift | +48.6% pooled · +41.2% median |
@@ -56,39 +56,38 @@ A five-page Tableau portfolio dashboard analysing a synthetic 2024 apparel retai
 
 ## 🖥️ Explore the five pages
 
-### 1️⃣ 📈 Executive KPI
-Weekly revenue with a four-week rolling view, regional share, category treemap, and one regional detail table.
+### 1️⃣ 📈 How did the business do in 2024?
+Weekly revenue, a fully labelled category treemap, and regional results. Q4 weekly revenue averaged $47,886 (+44% vs Jan–Sep), while 88.9% of first-choice stockouts fell in Oct–Dec as holiday demand rose against fixed opening stock with no replenishment in this synthetic model.
 
 ![Executive KPI — actual Tableau dashboard](screenshots/01-executive-kpi-actual-tableau.png)
 
-### 2️⃣ 👟 Sales & Categories
-The dashboard's **only bar chart** — all ten category bars in one blue — plus margin bubbles, cumulative SKU revenue, and SKU detail. The top 10 SKUs contribute 15.6%; it takes 126 SKUs to reach 80%.
+### 2️⃣ 👟 Which categories make the money?
+Category revenue bars in consistent category colours, named margin bubbles, and cumulative SKU revenue with an 80% reference line. The top 10 SKUs contribute 15.6%; 126 SKUs reach 80.3%.
 
 ![Sales and Categories — actual Tableau dashboard](screenshots/02-sales-categories-actual-tableau.png)
 
-### 3️⃣ 🗺️ Store Performance
-A colourful geographic store map by region, revenue-versus-margin scatter, orders-versus-AOV bubbles, and store detail. Store revenue ranges from Denver at $79,186 to Atlanta at $113,723 in the design data.
+### 3️⃣ 🗺️ Which stores sell the most?
+A colour-by-region store map and all 20 stores ranked by revenue with a $94,807 median line. Atlanta leads at $113,723; Denver is lowest at $79,186. Margin (48.0–48.9%) and basket size are almost the same everywhere.
 
 ![Store Performance — actual Tableau dashboard](screenshots/03-store-performance-actual-tableau.png)
 
-### 4️⃣ 📦 Inventory
-Category sell-through distributions, all 52 weeks of stockout events, inventory risk, and the slowest SKUs. Swim ends at 54.5% sell-through; stockouts peak at 626 events in the week of 23 Dec.
+### 4️⃣ 📦 Where is stock a problem?
+Category sell-through distributions, weekly first-choice stockouts, inventory risk, and the slowest SKUs. Stockouts total 2,162 and peak at 367 in the week of 16 Dec; 88.9% fell in Oct–Dec. Swim is the demand problem at 54.5% sell-through.
 
 ![Inventory — actual Tableau dashboard](screenshots/04-inventory-actual-tableau.png)
 
-### 5️⃣ 🏷️ Promotions & Margin
+### 5️⃣ 🏷️ Did promotions make money?
 Baseline-versus-promotion unit performance, discount depth, margin impact, and all ten promotions in one table. Volume rose, but none of the ten promotions was margin-positive.
 
 ![Promotions and Margin — actual Tableau dashboard](screenshots/05-promotions-margin-actual-tableau.png)
 
 ## 🎨 Design choices
 
-- Blue-to-mint fabric-inspired apparel theme with clean white cards
-- Compact title-only headers — no large text boxes wasting dashboard space
-- **Exactly one bar chart across all five pages**, with every bar in one colour
-- Colourful geographic map markers by region
-- **One detail table per page**
-- Familiar KPI cards and charts first, diagnostics and detail underneath
+- Colourful and clear: one plain question and one takeaway per page, jargon explained on the page
+- Colour means something — each category and region keeps its colour across every chart, map and table
+- Every treemap tile and bubble point labelled by name; clean field names with units
+- Ranked store bars with a median line instead of clustered scatter/bubble charts
+- **One full-width detail table per page**
 
 ## 🛠️ Techniques
 
@@ -101,7 +100,7 @@ Baseline-versus-promotion unit performance, discount depth, margin impact, and a
 
 - Promotion baseline is 14 days before plus 14 days after each promotion, excluding overlapping in-scope promotion days and days outside the data. Cannibalisation and pull-forward are not measured, so lift is **not proven causal incrementality**.
 - Unit lift is not revenue lift, and promotion margin impacts are not summed into a causal total.
-- Stockouts are events, not lost-sales dollars.
+- Stockouts count each demand item once when its first-choice SKU was unavailable; they are events, not lost-sales dollars. The synthetic model starts with fixed Dec 2023 stock and never replenishes.
 - Sell-through is units sold divided by units received; it is not inventory turnover.
 - The data contains no targets, prior year, footfall, supplier lead times, staffing, channel performance, GMROI, or weeks of cover, so none are invented.
 
